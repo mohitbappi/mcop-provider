@@ -1,0 +1,23 @@
+<svg width="121" height="122" viewBox="0 0 121 122" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M39.62 48.6667H56.4176C64.8165 48.6667 71.6663 55.3334 71.6663 63.4667V100.533C71.6663 108.7 64.8165 115.333 56.3488 115.333H39.5856C31.1867 115.333 24.3024 108.7 24.3024 100.567V84.5667H45.6437L40.1363 89.9001C39.1037 90.9001 39.1037 92.5334 40.1363 93.5334C40.6526 94.0334 41.341 94.2668 42.0295 94.2668C42.6835 94.2668 43.3719 94.0334 43.8882 93.5334L53.9393 83.8334C54.4556 83.3667 54.731 82.7001 54.731 82.0001C54.731 81.3334 54.4556 80.6667 53.9393 80.2001L43.8882 70.5001C42.8556 69.5001 41.1689 69.5001 40.1363 70.5001C39.1037 71.5001 39.1037 73.1334 40.1363 74.1334L45.6437 79.4334H24.3024V63.5001C24.3024 55.3334 31.1867 48.6667 39.62 48.6667ZM8.33301 81.9997C8.33301 80.5998 9.51711 79.4331 10.938 79.4331H24.3014V84.5664H10.938C9.51711 84.5664 8.33301 83.4331 8.33301 81.9997Z"
+    fill="#0075FF" />
+  <path d="M63 38V0" stroke="url(#paint0_linear_1_2)" stroke-width="2" stroke-linejoin="round" />
+  <path d="M83 62L121 62" stroke="url(#paint1_linear_1_2)" stroke-width="2" stroke-linejoin="round" />
+  <path d="M77.0001 45.8701L103.87 19" stroke="url(#paint2_linear_1_2)" stroke-width="2" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="63.5" y1="37" x2="63.5" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0075FF" />
+      <stop offset="1" stop-color="#C0F6DE" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="paint1_linear_1_2" x1="84" y1="62.5" x2="121" y2="62.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0075FF" />
+      <stop offset="1" stop-color="#C0F6DE" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="paint2_linear_1_2" x1="77.3536" y1="44.8094" x2="103.517" y2="18.6464"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0075FF" />
+      <stop offset="1" stop-color="#C0F6DE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,81 @@
+import {
+  GenderType,
+  PainStatusType,
+  PatientConditionType,
+  ProfileState,
+  SortType,
+  SpecialityType,
+  TreatmentStatus,
+} from '@/utils/enums';
+
+export interface GetPatientsVariablesModel {
+  offset: number;
+  limit: number;
+  active_status: ProfileState;
+  orderBy?: string;
+  sortType?: SortType;
+  search?: string;
+  surgeryType?: Array<SpecialityType>;
+  gender?: Array<GenderType>;
+  surgeryDate?: Array<string>;
+  dob?: Array<string>;
+  painStatus?: Array<PainStatusType>;
+  condition?: Array<PatientConditionType>;
+  providers?: Array<string>;
+}
+
+export interface PatientsData {
+  patient_id: string;
+  phone_number: string;
+  patient_name: string;
+  email: string;
+  birth_date: string;
+  gender: string;
+  profile_image: string;
+  is_active: boolean;
+  qr_key: string;
+  pain_avg: number;
+  treatment_key: number;
+  treatment_start_date: number;
+  surgery_type: string;
+  physician_name: string;
+  trajectory_score: number;
+  last_trajectory_score: number;
+}
+
+export interface PatientsResponse {
+  data: PatientsData[];
+  total_count: number;
+  offset: number;
+  limit: number;
+}
+
+export interface ParsedArchivedPatientsData {
+  patientId: string;
+  phoneNumber: string;
+  patientName: string;
+  email: string;
+  birthDate: string;
+  gender: string;
+  dob: string;
+  profileImage: string;
+  isActive: boolean;
+  qrKey: string;
+  painAvg: number;
+  treatmentKey: number;
+  treatmentStartDate: number;
+  surgeryType: string;
+  physicianName: string;
+  trajectoryScore: number;
+  lastTrajectoryScore: number;
+  surgeryLocation?: string;
+  pod: number;
+  treatmentStatus: TreatmentStatus;
+}
+
+export interface ParsedAchivedrPatientsResponse {
+  data: ParsedArchivedPatientsData[];
+  totalCount: number;
+  offset: number;
+  limit: number;
+}
